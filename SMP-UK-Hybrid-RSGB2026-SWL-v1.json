@@ -1,0 +1,5268 @@
+{
+  "bands": [
+    {
+      "color": "#6a5acd",
+      "end": 9000,
+      "name": "Space",
+      "start": 8300,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 11300,
+      "name": "Space + Licence-free",
+      "start": 9000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 14000,
+      "name": "Licence-free",
+      "start": 11300,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 19950,
+      "name": "Military + Licence-free",
+      "start": 14000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 20050,
+      "name": "Time/Freq + Licence-free",
+      "start": 19950,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 59750,
+      "name": "Military + Licence-free",
+      "start": 20050,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 60250,
+      "name": "Time/Freq + Licence-free",
+      "start": 59750,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 70000,
+      "name": "Military + Licence-free",
+      "start": 60250,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 72000,
+      "name": "Licence-free",
+      "start": 70000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 84000,
+      "name": "Military + Licence-free",
+      "start": 72000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 86000,
+      "name": "Licence-free",
+      "start": 84000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 90000,
+      "name": "Military + Licence-free",
+      "start": 86000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 110000,
+      "name": "Licence-free",
+      "start": 90000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 112000,
+      "name": "Military + Licence-free",
+      "start": 110000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 115000,
+      "name": "Licence-free",
+      "start": 112000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 126000,
+      "name": "Military + Licence-free",
+      "start": 115000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 130000,
+      "name": "Licence-free",
+      "start": 126000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 135700,
+      "name": "Military + Licence-free",
+      "start": 130000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 137800,
+      "name": "136kHz - CW/QRSS/NB digital",
+      "start": 135700,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 148500,
+      "name": "Military + Licence-free",
+      "start": 137800,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 255000,
+      "name": "Broadcast + Licence-free",
+      "start": 148500,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 283500,
+      "name": "Broadcast + Air",
+      "start": 255000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 315000,
+      "name": "Air + Marine",
+      "start": 283500,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 405000,
+      "name": "Air + Military",
+      "start": 315000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 415000,
+      "name": "Military + Licence-free",
+      "start": 405000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 472000,
+      "name": "Air + Marine",
+      "start": 415000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 475000,
+      "name": "630m - CW (200Hz max recommended)",
+      "start": 472000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 479000,
+      "name": "630m - CW/digimodes",
+      "start": 475000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 495000,
+      "name": "Air + Marine",
+      "start": 479000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 505000,
+      "name": "Marine + Licence-free",
+      "start": 495000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 526500,
+      "name": "Air + Marine",
+      "start": 505000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 1605000,
+      "name": "Broadcast + Licence-free",
+      "start": 526500,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 1605500,
+      "name": "Broadcast + Marine",
+      "start": 1605000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 1606500,
+      "name": "Marine + Licence-free",
+      "start": 1605500,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 1625000,
+      "name": "Marine + Military",
+      "start": 1606500,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 1635000,
+      "name": "Marine + Licence-free",
+      "start": 1625000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 1810000,
+      "name": "Marine + Military",
+      "start": 1635000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 1838000,
+      "name": "160m - CW",
+      "start": 1810000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 1840000,
+      "name": "160m - NB modes",
+      "start": 1838000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1843000,
+      "name": "160m - All",
+      "start": 1840000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 2000000,
+      "name": "160m - Phone/CW",
+      "start": 1843000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 2170000,
+      "name": "Marine + Military",
+      "start": 2000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 2190500,
+      "name": "Marine + Licence-free",
+      "start": 2170000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 2498000,
+      "name": "Marine + Military",
+      "start": 2190500,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 2502000,
+      "name": "Marine + Time/Freq",
+      "start": 2498000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 2850000,
+      "name": "Marine + Military",
+      "start": 2502000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 3025000,
+      "name": "Air + Marine",
+      "start": 2850000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 3400000,
+      "name": "Marine + Military",
+      "start": 3025000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 3500000,
+      "name": "Air + Marine",
+      "start": 3400000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 3510000,
+      "name": "80m - CW/DX priority",
+      "start": 3500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 3560000,
+      "name": "80m - CW/contest preferred",
+      "start": 3510000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 3570000,
+      "name": "80m - CW/QRP",
+      "start": 3560000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 3590000,
+      "name": "80m - NB modes",
+      "start": 3570000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 3600000,
+      "name": "80m - NB/Auto data",
+      "start": 3590000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 3650000,
+      "name": "80m - All/phone contest/Auto data",
+      "start": 3600000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 3700000,
+      "name": "80m - All/telephony",
+      "start": 3650000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 3775000,
+      "name": "80m - All/phone contest",
+      "start": 3700000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 3800000,
+      "name": "80m - All/DX telephony",
+      "start": 3775000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 3950000,
+      "name": "Marine + Military",
+      "start": 3800000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 4000000,
+      "name": "Marine + Licence-free",
+      "start": 3950000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 4650000,
+      "name": "Marine + Military",
+      "start": 4000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 4700000,
+      "name": "Air + Marine",
+      "start": 4650000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 4995000,
+      "name": "Marine + Military",
+      "start": 4700000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5005000,
+      "name": "Marine + Time/Freq",
+      "start": 4995000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5258500,
+      "name": "Marine + Military",
+      "start": 5005000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 5264000,
+      "name": "60m - All/CW QRP centre [Full only]",
+      "start": 5258500,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5276000,
+      "name": "Marine + Military",
+      "start": 5264000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 5284000,
+      "name": "60m - All/UK emergency comms [Full only]",
+      "start": 5276000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5288500,
+      "name": "Marine + Military",
+      "start": 5284000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 5292000,
+      "name": "60m - Beacons [Full only]",
+      "start": 5288500,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5298000,
+      "name": "Marine + Military",
+      "start": 5292000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 5307000,
+      "name": "60m - All [Full only]",
+      "start": 5298000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5313000,
+      "name": "Marine + Military",
+      "start": 5307000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 5323000,
+      "name": "60m - All/AM permitted [Full only]",
+      "start": 5313000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5333000,
+      "name": "Marine + Military",
+      "start": 5323000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 5338000,
+      "name": "60m - All [Full only]",
+      "start": 5333000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5354000,
+      "name": "Marine + Military",
+      "start": 5338000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 5358000,
+      "name": "60m - All/WRC-15 portion [Full only]",
+      "start": 5354000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5362000,
+      "name": "Marine + Military",
+      "start": 5358000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 5374500,
+      "name": "60m - All/WSPR [Full only]",
+      "start": 5362000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5378000,
+      "name": "Marine + Military",
+      "start": 5374500,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 5382000,
+      "name": "60m - All [Full only]",
+      "start": 5378000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5395000,
+      "name": "Marine + Military",
+      "start": 5382000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 5401500,
+      "name": "60m - All [Full only]",
+      "start": 5395000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5403500,
+      "name": "Marine + Military",
+      "start": 5401500,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 5406500,
+      "name": "60m - All [Full only]",
+      "start": 5403500,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5480000,
+      "name": "Marine + Military",
+      "start": 5406500,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 5680000,
+      "name": "Air + Marine",
+      "start": 5480000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5900000,
+      "name": "Marine + Military",
+      "start": 5680000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 6200000,
+      "name": "Marine + Licence-free",
+      "start": 5900000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 6525000,
+      "name": "Marine + Military",
+      "start": 6285000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 6685000,
+      "name": "Air + Marine",
+      "start": 6525000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 7000000,
+      "name": "Marine + Military",
+      "start": 6685000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 7040000,
+      "name": "40m - CW",
+      "start": 7000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 7047000,
+      "name": "40m - NB modes",
+      "start": 7040000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 7050000,
+      "name": "40m - NB/Auto data",
+      "start": 7047000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 7053000,
+      "name": "40m - All/Auto data",
+      "start": 7050000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 7060000,
+      "name": "40m - All/digimodes",
+      "start": 7053000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 7100000,
+      "name": "40m - All/SSB contest",
+      "start": 7060000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 7130000,
+      "name": "40m - All/emergency CoA",
+      "start": 7100000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 7200000,
+      "name": "40m - All/SSB contest",
+      "start": 7130000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 7350000,
+      "name": "Marine + Licence-free",
+      "start": 7200000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 8015000,
+      "name": "Marine + Military",
+      "start": 7350000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 8965000,
+      "name": "Air + Marine",
+      "start": 8815000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 9400000,
+      "name": "Marine + Military",
+      "start": 8965000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 9900000,
+      "name": "Marine + Licence-free",
+      "start": 9400000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 9995000,
+      "name": "Marine + Military",
+      "start": 9900000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 10005000,
+      "name": "Marine + Time/Freq",
+      "start": 9995000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 10100000,
+      "name": "Air + Marine",
+      "start": 10005000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 10130000,
+      "name": "30m - CW",
+      "start": 10100000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 10150000,
+      "name": "30m - NB/Auto data",
+      "start": 10130000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 11275000,
+      "name": "Marine + Military",
+      "start": 10150000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 11400000,
+      "name": "Air + Marine",
+      "start": 11275000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 11600000,
+      "name": "Marine + Military",
+      "start": 11400000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 12230000,
+      "name": "Marine + Licence-free",
+      "start": 11600000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 13260000,
+      "name": "Marine + Military",
+      "start": 12230000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 13360000,
+      "name": "Air + Marine",
+      "start": 13260000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 13570000,
+      "name": "Marine + Military",
+      "start": 13360000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 13870000,
+      "name": "Marine + Licence-free",
+      "start": 13570000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 14000000,
+      "name": "Marine + Military",
+      "start": 13870000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 14060000,
+      "name": "20m - CW/contest preferred",
+      "start": 14000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 14070000,
+      "name": "20m - CW",
+      "start": 14060000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 14089000,
+      "name": "20m - NB modes",
+      "start": 14070000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 14099000,
+      "name": "20m - NB/Auto data",
+      "start": 14089000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 14101000,
+      "name": "20m - Beacons",
+      "start": 14099000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 14112000,
+      "name": "20m - All/Auto data",
+      "start": 14101000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 14125000,
+      "name": "20m - All (excluding digimodes)",
+      "start": 14112000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 14300000,
+      "name": "20m - All/SSB contest",
+      "start": 14125000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 14350000,
+      "name": "20m - All",
+      "start": 14300000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 14990000,
+      "name": "Marine + Military",
+      "start": 14350000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 15010000,
+      "name": "Marine + Time/Freq",
+      "start": 14990000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 15100000,
+      "name": "Marine + Military",
+      "start": 15010000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 15800000,
+      "name": "Marine + Licence-free",
+      "start": 15100000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 17480000,
+      "name": "Marine + Military",
+      "start": 15800000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 17900000,
+      "name": "Marine + Licence-free",
+      "start": 17480000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 17970000,
+      "name": "Air + Marine",
+      "start": 17900000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 18068000,
+      "name": "Marine + Military",
+      "start": 17970000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 18095000,
+      "name": "17m - CW",
+      "start": 18068000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 18105000,
+      "name": "17m - NB modes",
+      "start": 18095000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 18109000,
+      "name": "17m - NB/Auto data",
+      "start": 18105000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 18111000,
+      "name": "17m - Beacons",
+      "start": 18109000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 18120000,
+      "name": "17m - All/Auto data",
+      "start": 18111000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 18168000,
+      "name": "17m - All",
+      "start": 18120000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 18900000,
+      "name": "Marine + Military",
+      "start": 18168000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 19020000,
+      "name": "Marine + Licence-free",
+      "start": 18900000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 19990000,
+      "name": "Marine + Military",
+      "start": 19020000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 20010000,
+      "name": "Marine + Time/Freq",
+      "start": 19990000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 21000000,
+      "name": "Marine + Military",
+      "start": 20010000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 21070000,
+      "name": "15m - CW",
+      "start": 21000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 21090000,
+      "name": "15m - NB modes",
+      "start": 21070000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 21110000,
+      "name": "15m - NB/Auto data",
+      "start": 21090000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 21120000,
+      "name": "15m - All except SSB/Auto data",
+      "start": 21110000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 21149000,
+      "name": "15m - NB modes",
+      "start": 21120000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 21151000,
+      "name": "15m - Beacons",
+      "start": 21149000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 21450000,
+      "name": "15m - All",
+      "start": 21151000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 21850000,
+      "name": "Marine + Licence-free",
+      "start": 21450000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 21870000,
+      "name": "Marine + Military",
+      "start": 21850000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 21924000,
+      "name": "Marine + Licence-free",
+      "start": 21870000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 22000000,
+      "name": "Air + Marine",
+      "start": 21924000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 24890000,
+      "name": "Marine + Military",
+      "start": 22000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 24915000,
+      "name": "12m - CW",
+      "start": 24890000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 24925000,
+      "name": "12m - NB modes",
+      "start": 24915000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 24929000,
+      "name": "12m - NB/Auto data",
+      "start": 24925000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 24931000,
+      "name": "12m - Beacons",
+      "start": 24929000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 24940000,
+      "name": "12m - All/Auto data",
+      "start": 24931000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 24990000,
+      "name": "12m - All",
+      "start": 24940000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 25010000,
+      "name": "Marine + Time/Freq",
+      "start": 24990000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 25550000,
+      "name": "Marine + Military",
+      "start": 25010000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 25670000,
+      "name": "Marine + Radio Astro",
+      "start": 25550000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 26100000,
+      "name": "Marine + Licence-free",
+      "start": 25670000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 26960000,
+      "name": "Marine + Military",
+      "start": 26100000,
+      "type": "amateur"
+    },
+    {
+      "color": "#b07d62",
+      "end": 27410000,
+      "name": "CB Radio",
+      "start": 26960000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 27500000,
+      "name": "Marine + Military",
+      "start": 27410000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 27596250,
+      "name": "Military + Licence-free",
+      "start": 27500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#b07d62",
+      "end": 27996250,
+      "name": "CB Radio",
+      "start": 27596250,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 28000000,
+      "name": "Military + Licence-free",
+      "start": 27996250,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 28070000,
+      "name": "10m - CW",
+      "start": 28000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 28120000,
+      "name": "10m - NB modes",
+      "start": 28070000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 28150000,
+      "name": "10m - NB/Auto data",
+      "start": 28120000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 28190000,
+      "name": "10m - NB modes",
+      "start": 28150000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 28199000,
+      "name": "10m - Regional time-shared beacons",
+      "start": 28190000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 28201000,
+      "name": "10m - Worldwide time-shared beacons",
+      "start": 28199000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 28225000,
+      "name": "10m - Continuous-duty beacons",
+      "start": 28201000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 28300000,
+      "name": "10m - All/beacons",
+      "start": 28225000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 28320000,
+      "name": "10m - All/Auto data",
+      "start": 28300000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 29100000,
+      "name": "10m - All",
+      "start": 28320000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 29200000,
+      "name": "10m - FM simplex",
+      "start": 29100000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 29300000,
+      "name": "10m - Auto data",
+      "start": 29200000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 29510000,
+      "name": "10m - Sat links",
+      "start": 29300000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 29520000,
+      "name": "10m - Guard channel",
+      "start": 29510000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 29590000,
+      "name": "10m - Rptr inputs",
+      "start": 29520000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 29620000,
+      "name": "10m - FM calling/simplex centres",
+      "start": 29590000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 29700000,
+      "name": "10m - Rptr outputs",
+      "start": 29620000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 30005000,
+      "name": "Military + Licence-free",
+      "start": 29700000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 30010000,
+      "name": "Military + Space",
+      "start": 30005000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 37500000,
+      "name": "Military + Licence-free",
+      "start": 30010000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 37750000,
+      "name": "Military",
+      "start": 37500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 38250000,
+      "name": "Military + Radio Astro",
+      "start": 37750000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 39025000,
+      "name": "Military",
+      "start": 38250000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 39025001,
+      "name": "Military + Licence-free",
+      "start": 39025000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 39050000,
+      "name": "Military",
+      "start": 39025001,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 39050001,
+      "name": "Military + Licence-free",
+      "start": 39050000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 39937500,
+      "name": "Military",
+      "start": 39050001,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 40112500,
+      "name": "Military + Licence-free",
+      "start": 39937500,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 40660000,
+      "name": "Military",
+      "start": 40112500,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 41000000,
+      "name": "Military + Licence-free",
+      "start": 40660000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 46000000,
+      "name": "Military",
+      "start": 41000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 47000000,
+      "name": "Military + Space",
+      "start": 46000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 47400001,
+      "name": "Licence-free",
+      "start": 47400000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 47431250,
+      "name": "Licence-free",
+      "start": 47418750,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 47543750,
+      "name": "Licence-free",
+      "start": 47443750,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 48800000,
+      "name": "PMSE",
+      "start": 47550000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 49500000,
+      "name": "Business",
+      "start": 48968800,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 49980000,
+      "name": "Licence-free",
+      "start": 49820000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 50100000,
+      "name": "6m - CW/sync beacons",
+      "start": 50000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 50200000,
+      "name": "6m - SSB/CW DX",
+      "start": 50100000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 50300000,
+      "name": "6m - SSB/CW general",
+      "start": 50200000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 50400000,
+      "name": "6m - MGM/NB/CW",
+      "start": 50300000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 50500000,
+      "name": "6m - Beacons",
+      "start": 50400000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 50700000,
+      "name": "6m - All/digital comms",
+      "start": 50500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 50900000,
+      "name": "6m - Rptr outputs",
+      "start": 50700000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 51200000,
+      "name": "6m - All",
+      "start": 50900000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 51400000,
+      "name": "6m - Rptr inputs",
+      "start": 51200000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 52000000,
+      "name": "6m - All/FM-DV simplex",
+      "start": 51400000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 52950000,
+      "name": "PMSE",
+      "start": 52000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 55750000,
+      "name": "PMSE",
+      "start": 53750000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 60593750,
+      "name": "Business",
+      "start": 55756250,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 62750000,
+      "name": "PMSE",
+      "start": 60750000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 63500000,
+      "name": "Business",
+      "start": 62756250,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 64500000,
+      "name": "Space + Business",
+      "start": 63500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 67750000,
+      "name": "Business",
+      "start": 64500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 67837500,
+      "name": "Business + PMSE",
+      "start": 67750000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 67993750,
+      "name": "Business",
+      "start": 67837500,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 69156250,
+      "name": "Business",
+      "start": 68087500,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 69181250,
+      "name": "Business + PMSE",
+      "start": 69156250,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 69987500,
+      "name": "Business",
+      "start": 69181250,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 70090000,
+      "name": "4m - Beacons",
+      "start": 70000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 70100000,
+      "name": "4m - Personal beacons",
+      "start": 70090000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 70250000,
+      "name": "4m - NB modes",
+      "start": 70100000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 70294000,
+      "name": "4m - All",
+      "start": 70250000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 70500000,
+      "name": "4m - Chan all modes",
+      "start": 70294000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 72787500,
+      "name": "Business",
+      "start": 70500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 74681250,
+      "name": "Military",
+      "start": 72800000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 74718750,
+      "name": "PMSE",
+      "start": 74681250,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 74800000,
+      "name": "Military",
+      "start": 74718750,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 75200000,
+      "name": "Air + Military",
+      "start": 74800000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 75262500,
+      "name": "Military",
+      "start": 75200000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 75300000,
+      "name": "Military + PMSE",
+      "start": 75262500,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 76700000,
+      "name": "Military",
+      "start": 75300000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 76806250,
+      "name": "Business",
+      "start": 76712500,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 76843750,
+      "name": "Business + PMSE",
+      "start": 76806250,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 77512500,
+      "name": "Business",
+      "start": 76843750,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 77550000,
+      "name": "Business + Licence-free",
+      "start": 77512500,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 77987500,
+      "name": "Business",
+      "start": 77550000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 78183750,
+      "name": "Military",
+      "start": 78000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 78258750,
+      "name": "Military + PMSE",
+      "start": 78183750,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 80000000,
+      "name": "Military",
+      "start": 78258750,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 82656250,
+      "name": "Business",
+      "start": 80000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 82681250,
+      "name": "Business + PMSE",
+      "start": 82656250,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 83487500,
+      "name": "Business",
+      "start": 82681250,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 85000000,
+      "name": "Military",
+      "start": 83500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 86306250,
+      "name": "Business",
+      "start": 85012500,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 86318750,
+      "name": "Business + Other",
+      "start": 86306250,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 86668750,
+      "name": "Business",
+      "start": 86318750,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 86681250,
+      "name": "Business + PMSE",
+      "start": 86668750,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 86806250,
+      "name": "Business",
+      "start": 86681250,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 86843750,
+      "name": "Business + PMSE",
+      "start": 86806250,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 87487500,
+      "name": "Business",
+      "start": 86843750,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 108000000,
+      "name": "Broadcast + Licence-free",
+      "start": 87500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 121494000,
+      "name": "Air + Military",
+      "start": 108000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 121506000,
+      "name": "Air + Marine",
+      "start": 121494000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 121637500,
+      "name": "Air + Military",
+      "start": 121506000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 121662500,
+      "name": "Air + Marine",
+      "start": 121637500,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 123094000,
+      "name": "Air + Military",
+      "start": 121662500,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 123106000,
+      "name": "Air + Marine",
+      "start": 123094000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 137000000,
+      "name": "Air + Military",
+      "start": 123106000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 137962000,
+      "name": "Military + Satellite",
+      "start": 137000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 138000000,
+      "name": "Marine + Military",
+      "start": 137962000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 138200000,
+      "name": "Marine + Business",
+      "start": 138000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 138450000,
+      "name": "Marine + Licence-free",
+      "start": 138200000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 139518750,
+      "name": "Marine",
+      "start": 138450000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 140981250,
+      "name": "Marine + Business",
+      "start": 139518750,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 140987500,
+      "name": "Marine",
+      "start": 140981250,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 141487500,
+      "name": "Marine + PMSE",
+      "start": 140987500,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 141900000,
+      "name": "Marine",
+      "start": 141487500,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 143000000,
+      "name": "Marine + Military",
+      "start": 141900000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 144000000,
+      "name": "Marine + Business",
+      "start": 143000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 144025000,
+      "name": "2m - All/Sat downlinks",
+      "start": 144000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 144100000,
+      "name": "2m - CW/EME CW",
+      "start": 144025000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 144110000,
+      "name": "2m - CW/meteor-scatter calling",
+      "start": 144100000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 144150000,
+      "name": "2m - CW/MGM",
+      "start": 144110000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 144400000,
+      "name": "2m - CW/MGM/SSB",
+      "start": 144150000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 144490000,
+      "name": "2m - Beacons",
+      "start": 144400000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 144500000,
+      "name": "2m - Beacon guard band",
+      "start": 144490000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 144794000,
+      "name": "2m - All",
+      "start": 144500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 144990000,
+      "name": "2m - MGM/digital comms",
+      "start": 144794000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 145193500,
+      "name": "2m - Rptr inputs",
+      "start": 144990000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 145200000,
+      "name": "2m - Amateur",
+      "start": 145193500,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 145593500,
+      "name": "2m - FM/DV simplex/space comms",
+      "start": 145200000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 145793500,
+      "name": "2m - Rptr outputs",
+      "start": 145593500,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 145806000,
+      "name": "2m - Amateur",
+      "start": 145793500,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 146000000,
+      "name": "2m - Sat only",
+      "start": 145806000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 146900000,
+      "name": "146MHz - WB digital [Full/NoV]",
+      "start": 146000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 147000000,
+      "name": "146MHz - NB digital/DV [Full/NoV]",
+      "start": 146900000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 148000000,
+      "name": "Marine + Other",
+      "start": 147000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 148018750,
+      "name": "Marine",
+      "start": 148000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 148981250,
+      "name": "Marine + Business",
+      "start": 148018750,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 149000000,
+      "name": "Marine",
+      "start": 148981250,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 149900000,
+      "name": "Marine + Military",
+      "start": 149000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 150000000,
+      "name": "Marine + Satellite",
+      "start": 149900000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 150050000,
+      "name": "Marine + Space",
+      "start": 150000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 152000000,
+      "name": "Marine + Radio Astro",
+      "start": 150050000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 153025000,
+      "name": "Marine",
+      "start": 152000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 153475000,
+      "name": "Marine + Business",
+      "start": 153025000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 153500000,
+      "name": "Marine",
+      "start": 153475000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 154000000,
+      "name": "Marine + Military",
+      "start": 153500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 155000000,
+      "name": "Marine + Business",
+      "start": 154000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 155343750,
+      "name": "Marine",
+      "start": 155000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 155356250,
+      "name": "Marine + Other",
+      "start": 155343750,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 157205000,
+      "name": "Marine",
+      "start": 155356250,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 165037500,
+      "name": "Marine + Business",
+      "start": 157205000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 165043750,
+      "name": "Marine",
+      "start": 165037500,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 169400000,
+      "name": "Business",
+      "start": 165050000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 169812500,
+      "name": "Business + Licence-free",
+      "start": 169400000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 173093750,
+      "name": "Business",
+      "start": 169812500,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 173193750,
+      "name": "Licence-free",
+      "start": 173181250,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 173987500,
+      "name": "Licence-free",
+      "start": 173200000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 174000000,
+      "name": "Licence-free + Other",
+      "start": 173987500,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 175100000,
+      "name": "Licence-free",
+      "start": 174000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 175350000,
+      "name": "PMSE",
+      "start": 175150000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 175625000,
+      "name": "PMSE",
+      "start": 175425000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 177100000,
+      "name": "PMSE",
+      "start": 176300000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 181693750,
+      "name": "Business",
+      "start": 177512500,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 181806250,
+      "name": "Business + PMSE",
+      "start": 181693750,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 184487500,
+      "name": "Business",
+      "start": 181806250,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 185100000,
+      "name": "PMSE",
+      "start": 184500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 189693750,
+      "name": "Business",
+      "start": 185212500,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 189806250,
+      "name": "Business + PMSE",
+      "start": 189693750,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 191487500,
+      "name": "Business",
+      "start": 189806250,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 193100000,
+      "name": "PMSE",
+      "start": 191600000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 199487500,
+      "name": "Business",
+      "start": 193212500,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 201100000,
+      "name": "PMSE",
+      "start": 199600000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 207487500,
+      "name": "Business",
+      "start": 201212500,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 210200000,
+      "name": "PMSE",
+      "start": 207600000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 216000000,
+      "name": "Broadcast",
+      "start": 210792000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 225000000,
+      "name": "Broadcast + Military",
+      "start": 216000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 230000000,
+      "name": "Broadcast",
+      "start": 225000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 232000000,
+      "name": "Military",
+      "start": 230000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 236000000,
+      "name": "Military + Radio Astro",
+      "start": 232000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 242987500,
+      "name": "Military",
+      "start": 236000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 242994000,
+      "name": "Air + Military",
+      "start": 242987500,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 243006000,
+      "name": "Air + Marine",
+      "start": 242994000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 243012500,
+      "name": "Air + Military",
+      "start": 243006000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 326500000,
+      "name": "Military",
+      "start": 243012500,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 328500000,
+      "name": "Military + Radio Astro",
+      "start": 326500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 328600000,
+      "name": "Military",
+      "start": 328500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 335400000,
+      "name": "Air + Military",
+      "start": 328600000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 380000000,
+      "name": "Military",
+      "start": 335400000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 385000000,
+      "name": "Military + Other",
+      "start": 380000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 390000000,
+      "name": "Military",
+      "start": 385000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 395000000,
+      "name": "Military + Other",
+      "start": 390000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 399900000,
+      "name": "Military",
+      "start": 395000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 400050000,
+      "name": "Space",
+      "start": 399900000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 400150000,
+      "name": "Time/Freq",
+      "start": 400050000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 406000000,
+      "name": "Military + Space",
+      "start": 400150000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 406100000,
+      "name": "Marine + Licence-free",
+      "start": 406000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 410000000,
+      "name": "Military + Radio Astro",
+      "start": 406100000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 412000000,
+      "name": "Business + Other",
+      "start": 410000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 414000000,
+      "name": "Mobile",
+      "start": 412000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 420000000,
+      "name": "Military + Business",
+      "start": 414000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 422000000,
+      "name": "Business + Other",
+      "start": 420000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 424000000,
+      "name": "Mobile",
+      "start": 422000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 425000000,
+      "name": "Military + Business",
+      "start": 424000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 425012500,
+      "name": "Military",
+      "start": 425000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 430000000,
+      "name": "Military + Business",
+      "start": 425012500,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 431981000,
+      "name": "70cm - All/links/digital repeaters",
+      "start": 430000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 432000000,
+      "name": "70cm - Amateur",
+      "start": 431981000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 432400000,
+      "name": "70cm - NB modes",
+      "start": 432000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 432490000,
+      "name": "70cm - Beacons",
+      "start": 432400000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 432994000,
+      "name": "70cm - All/weak-signal MGM",
+      "start": 432490000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 433381000,
+      "name": "70cm - Rptr outputs",
+      "start": 432994000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 433394000,
+      "name": "70cm - Amateur",
+      "start": 433381000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 433581000,
+      "name": "70cm - FM/DV simplex",
+      "start": 433394000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 433600000,
+      "name": "70cm - Amateur",
+      "start": 433581000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 434000000,
+      "name": "70cm - All/digital comms",
+      "start": 433600000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 434594000,
+      "name": "70cm - FM/DV/gateways/all modes",
+      "start": 434000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 434981000,
+      "name": "70cm - Rptr inputs",
+      "start": 434594000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 435000000,
+      "name": "70cm - Amateur",
+      "start": 434981000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 436000000,
+      "name": "70cm - Satellites only",
+      "start": 435000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 438000000,
+      "name": "70cm - Satellites/experimental DATV-data",
+      "start": 436000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 440000000,
+      "name": "70cm - All/repeaters/digital",
+      "start": 438000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 440012500,
+      "name": "Military",
+      "start": 440000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 443975000,
+      "name": "Military + Business",
+      "start": 440012500,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 445512500,
+      "name": "Military",
+      "start": 443975000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 449725000,
+      "name": "Military + Business",
+      "start": 445512500,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 450000000,
+      "name": "Military",
+      "start": 449725000,
+      "type": "amateur"
+    },
+    {
+      "color": "#777777",
+      "end": 451506250,
+      "name": "Other",
+      "start": 450000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 453000000,
+      "name": "Business + Other",
+      "start": 451506250,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 454987500,
+      "name": "Business",
+      "start": 453000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 455475000,
+      "name": "Business + PMSE",
+      "start": 454987500,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 455875000,
+      "name": "Business",
+      "start": 455475000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 456000000,
+      "name": "Business + Other",
+      "start": 455875000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 456518750,
+      "name": "Business",
+      "start": 456000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 456531250,
+      "name": "Marine + Business",
+      "start": 456518750,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 456900000,
+      "name": "Business",
+      "start": 456531250,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 457100000,
+      "name": "Business + Licence-free",
+      "start": 456900000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 457250000,
+      "name": "Business + Other",
+      "start": 457100000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 457475000,
+      "name": "Business + PMSE",
+      "start": 457250000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 457500000,
+      "name": "Business + Other",
+      "start": 457475000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 457512500,
+      "name": "Business + Fixed",
+      "start": 457500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 457518800,
+      "name": "Air + Business",
+      "start": 457512500,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 457543750,
+      "name": "Air + Marine",
+      "start": 457518800,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 457543800,
+      "name": "Air + Business",
+      "start": 457543750,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 457556250,
+      "name": "Air + Marine",
+      "start": 457543800,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 457556300,
+      "name": "Air + Business",
+      "start": 457556250,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 457568750,
+      "name": "Air + Marine",
+      "start": 457556300,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 457568800,
+      "name": "Air + Business",
+      "start": 457568750,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 457581250,
+      "name": "Air + Marine",
+      "start": 457568800,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 457587500,
+      "name": "Air + Business",
+      "start": 457581250,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 458500000,
+      "name": "Business + Fixed",
+      "start": 457587500,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 458781250,
+      "name": "Business + Licence-free",
+      "start": 458500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 459000000,
+      "name": "Licence-free",
+      "start": 458781250,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 459500000,
+      "name": "Business + Licence-free",
+      "start": 459000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#777777",
+      "end": 459518750,
+      "name": "Other",
+      "start": 459500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 459531250,
+      "name": "Business",
+      "start": 459525000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 459543750,
+      "name": "Business + Other",
+      "start": 459531250,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 460496880,
+      "name": "Business",
+      "start": 459543750,
+      "type": "amateur"
+    },
+    {
+      "color": "#777777",
+      "end": 460750000,
+      "name": "Other",
+      "start": 460500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 461231250,
+      "name": "Business",
+      "start": 460759380,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 461256250,
+      "name": "Business + PMSE",
+      "start": 461231250,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 462493800,
+      "name": "Business",
+      "start": 461256250,
+      "type": "amateur"
+    },
+    {
+      "color": "#777777",
+      "end": 462750000,
+      "name": "Other",
+      "start": 462500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 463000000,
+      "name": "PMSE",
+      "start": 462750000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 464000000,
+      "name": "Fixed",
+      "start": 463000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#777777",
+      "end": 466062500,
+      "name": "Other",
+      "start": 464000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#777777",
+      "end": 467250000,
+      "name": "Other",
+      "start": 466087500,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 467512500,
+      "name": "PMSE",
+      "start": 467262500,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 467518800,
+      "name": "Air + PMSE",
+      "start": 467512500,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 467531250,
+      "name": "Air + Marine",
+      "start": 467518800,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 467531300,
+      "name": "Air + PMSE",
+      "start": 467531250,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 467543750,
+      "name": "Air + Marine",
+      "start": 467531300,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 467543800,
+      "name": "Air + PMSE",
+      "start": 467543750,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 467556250,
+      "name": "Air + Marine",
+      "start": 467543800,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 467556300,
+      "name": "Air + PMSE",
+      "start": 467556250,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 467568750,
+      "name": "Air + Marine",
+      "start": 467556300,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 467568800,
+      "name": "Air + PMSE",
+      "start": 467568750,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 467581250,
+      "name": "Air + Marine",
+      "start": 467568800,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 467587500,
+      "name": "Air + PMSE",
+      "start": 467581250,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 469875000,
+      "name": "PMSE",
+      "start": 467587500,
+      "type": "amateur"
+    },
+    {
+      "color": "#777777",
+      "end": 470000000,
+      "name": "Other",
+      "start": 469875000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 606000000,
+      "name": "Broadcast + PMSE",
+      "start": 470000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 614000000,
+      "name": "PMSE",
+      "start": 606000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 694000000,
+      "name": "Broadcast + PMSE",
+      "start": 614000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 733000000,
+      "name": "Mobile",
+      "start": 703000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 788000000,
+      "name": "Mobile",
+      "start": 738000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 821000000,
+      "name": "Mobile",
+      "start": 790000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 832000000,
+      "name": "PMSE",
+      "start": 823000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 862000000,
+      "name": "Mobile",
+      "start": 832000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 876000000,
+      "name": "Licence-free",
+      "start": 863000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 880000000,
+      "name": "Business",
+      "start": 876000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 888000000,
+      "name": "Mobile",
+      "start": 880000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 889000000,
+      "name": "Mobile + Licence-free",
+      "start": 888000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 890000000,
+      "name": "Mobile",
+      "start": 889000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 915000000,
+      "name": "Military + Mobile",
+      "start": 890000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 917000000,
+      "name": "Space + Licence-free",
+      "start": 915000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 921000000,
+      "name": "Licence-free",
+      "start": 917000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 925000000,
+      "name": "Business",
+      "start": 921000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 942000000,
+      "name": "Military + Mobile",
+      "start": 925000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 960000000,
+      "name": "Mobile",
+      "start": 942000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 1240000000,
+      "name": "Air + Military",
+      "start": 960000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 1240500000,
+      "name": "23cm - Alternative NB",
+      "start": 1240000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 1240750000,
+      "name": "23cm - Beacons",
+      "start": 1240500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1241000000,
+      "name": "23cm - Rptr inputs",
+      "start": 1240750000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 1241750000,
+      "name": "23cm - HS data",
+      "start": 1241000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1242000000,
+      "name": "23cm - FM/DV channels",
+      "start": 1241750000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 1249000000,
+      "name": "23cm - ATV/DATV repeater inputs",
+      "start": 1242000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1249250000,
+      "name": "23cm - Rptr outputs",
+      "start": 1249000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1260000000,
+      "name": "23cm - Amateur/caution near primary users",
+      "start": 1249250000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 1270000000,
+      "name": "23cm - Sat uplinks",
+      "start": 1260000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1290994000,
+      "name": "23cm - Amateur",
+      "start": 1270000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1291481000,
+      "name": "23cm - Rptr inputs",
+      "start": 1290994000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1291494000,
+      "name": "23cm - Amateur",
+      "start": 1291481000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1296000000,
+      "name": "23cm - All",
+      "start": 1291494000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 1296150000,
+      "name": "23cm - CW/MGM/EME",
+      "start": 1296000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1296800000,
+      "name": "23cm - NB SSB/MGM",
+      "start": 1296150000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 1296994000,
+      "name": "23cm - Beacons",
+      "start": 1296800000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1297481000,
+      "name": "23cm - Rptr outputs",
+      "start": 1296994000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1297494000,
+      "name": "23cm - Amateur",
+      "start": 1297481000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1297981000,
+      "name": "23cm - FM/DV simplex",
+      "start": 1297494000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1298000000,
+      "name": "23cm - Amateur",
+      "start": 1297981000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1299000000,
+      "name": "23cm - All",
+      "start": 1298000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 1299750000,
+      "name": "23cm - HS data",
+      "start": 1299000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 1300000000,
+      "name": "23cm - FM/DV channels",
+      "start": 1299750000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 1325000000,
+      "name": "23cm - ATV/DATV repeater outputs",
+      "start": 1300000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 1350000000,
+      "name": "Air + Military",
+      "start": 1325000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 1400000000,
+      "name": "Military + Radio Astro",
+      "start": 1350000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 1427000000,
+      "name": "Radio Astro + Space",
+      "start": 1400000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 1429000000,
+      "name": "Military + Space",
+      "start": 1427000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 1452000000,
+      "name": "Military",
+      "start": 1429000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 1492000000,
+      "name": "Mobile",
+      "start": 1452000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 1517000000,
+      "name": "Fixed",
+      "start": 1492000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 1518000000,
+      "name": "PMSE",
+      "start": 1517000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 1525000000,
+      "name": "Satellite + PMSE",
+      "start": 1518000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 1544000000,
+      "name": "Marine + Satellite",
+      "start": 1525000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 1545000000,
+      "name": "Marine",
+      "start": 1544000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 1559000000,
+      "name": "Marine + Satellite",
+      "start": 1545000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 1626500000,
+      "name": "Military + Satellite",
+      "start": 1559000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 1645500000,
+      "name": "Marine + Satellite",
+      "start": 1626500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 1646500000,
+      "name": "Marine",
+      "start": 1645500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 1656500000,
+      "name": "Air + Marine",
+      "start": 1646500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 1660500000,
+      "name": "Marine + Satellite",
+      "start": 1656500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 1668400000,
+      "name": "Radio Astro + Space",
+      "start": 1660500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 1670000000,
+      "name": "Radio Astro",
+      "start": 1668400000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 1672000000,
+      "name": "Satellite",
+      "start": 1670000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 1673000000,
+      "name": "Satellite + Fixed",
+      "start": 1672000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 1675000000,
+      "name": "Satellite",
+      "start": 1673000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#777777",
+      "end": 1685000000,
+      "name": "Other",
+      "start": 1677000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 1687000000,
+      "name": "Fixed",
+      "start": 1686000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 1710000000,
+      "name": "Space",
+      "start": 1690000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 1718200000,
+      "name": "Mobile",
+      "start": 1710000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 1722200000,
+      "name": "Radio Astro + Mobile",
+      "start": 1718200000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 1750000000,
+      "name": "Mobile",
+      "start": 1722200000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 1785000000,
+      "name": "Military + Mobile",
+      "start": 1750000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 1805000000,
+      "name": "Military + PMSE",
+      "start": 1785000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 1880000000,
+      "name": "Military + Mobile",
+      "start": 1805000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#999999",
+      "end": 1900000000,
+      "name": "Licence-free",
+      "start": 1880000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 1980000000,
+      "name": "Mobile",
+      "start": 1900000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 2010000000,
+      "name": "Satellite",
+      "start": 1980000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 2025000000,
+      "name": "PMSE",
+      "start": 2010000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 2110000000,
+      "name": "Military + Satellite",
+      "start": 2025000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 2170000000,
+      "name": "Mobile",
+      "start": 2110000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 2200000000,
+      "name": "Satellite",
+      "start": 2170000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 2290000000,
+      "name": "Military + Satellite",
+      "start": 2200000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 2300000000,
+      "name": "Radio Astro + PMSE",
+      "start": 2290000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 2300400000,
+      "name": "2.3GHz - NB [Full/NoV]",
+      "start": 2300000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 2301800000,
+      "name": "2.3GHz - WB [Full/NoV]",
+      "start": 2300400000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 2302000000,
+      "name": "2.3GHz - NB/EME [Full/NoV]",
+      "start": 2301800000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 2320000000,
+      "name": "13cm - National plan/links/high-speed data",
+      "start": 2310000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 2320800000,
+      "name": "13cm - NB/EME",
+      "start": 2320000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 2321000000,
+      "name": "13cm - Beacons",
+      "start": 2320800000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 2322000000,
+      "name": "13cm - FM/DV",
+      "start": 2321000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 2350000000,
+      "name": "13cm - WB/data/ATV",
+      "start": 2322000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 2390000000,
+      "name": "Military + Mobile",
+      "start": 2350000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 2400000000,
+      "name": "13cm - All",
+      "start": 2390000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 2450000000,
+      "name": "13cm - Sat/ATV",
+      "start": 2400000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 2483500000,
+      "name": "Military + PMSE",
+      "start": 2450000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 2500000000,
+      "name": "Satellite + PMSE",
+      "start": 2483500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 2655000000,
+      "name": "Mobile",
+      "start": 2500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 2700000000,
+      "name": "Radio Astro + Space",
+      "start": 2655000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 2900000000,
+      "name": "Air + Military",
+      "start": 2700000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 3100000000,
+      "name": "Air + Marine",
+      "start": 2900000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 3300000000,
+      "name": "Military + Space",
+      "start": 3100000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 3400000000,
+      "name": "Military + Other",
+      "start": 3300000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 3400800000,
+      "name": "9cm - NB/CW/SSB/MGM/EME",
+      "start": 3400000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 3400995000,
+      "name": "9cm - Beacons",
+      "start": 3400800000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 3401000000,
+      "name": "9cm - Amateur",
+      "start": 3400995000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 3402000000,
+      "name": "9cm - Data/remote control",
+      "start": 3401000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 3410000000,
+      "name": "9cm - WB/DATV",
+      "start": 3402000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 3600000000,
+      "name": "Military + Mobile",
+      "start": 3410000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#00a6a6",
+      "end": 3800000000,
+      "name": "Mobile",
+      "start": 3600000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 4200000000,
+      "name": "Satellite + Space",
+      "start": 3800000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 4400000000,
+      "name": "Air + Military",
+      "start": 4200000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 4500000000,
+      "name": "Military",
+      "start": 4400000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 4600000000,
+      "name": "Military + Licence-free",
+      "start": 4500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 5000000000,
+      "name": "Military + Radio Astro",
+      "start": 4600000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 5250000000,
+      "name": "Air + Military",
+      "start": 5000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 5255000000,
+      "name": "Military + Licence-free",
+      "start": 5250000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 5350000000,
+      "name": "Military + Space",
+      "start": 5255000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 5470000000,
+      "name": "Air + Military",
+      "start": 5350000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 5570000000,
+      "name": "Military + Space",
+      "start": 5470000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 5588000000,
+      "name": "Military + PMSE",
+      "start": 5570000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 5600000000,
+      "name": "Military + Licence-free",
+      "start": 5588000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 5650000000,
+      "name": "Military + Space",
+      "start": 5600000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 5668000000,
+      "name": "6cm - All/Sat uplinks",
+      "start": 5650000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5670000000,
+      "name": "6cm - Alternative NB",
+      "start": 5668000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 5680000000,
+      "name": "6cm - All",
+      "start": 5670000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 5725000000,
+      "name": "Military + Space",
+      "start": 5680000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 5755000000,
+      "name": "Military + Satellite",
+      "start": 5725000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 5760000000,
+      "name": "6cm - All",
+      "start": 5755000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 5762000000,
+      "name": "6cm - NB/CW/SSB/MGM/EME",
+      "start": 5760000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 5765000000,
+      "name": "6cm - All",
+      "start": 5762000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 5820000000,
+      "name": "Military + Satellite",
+      "start": 5765000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 5830000000,
+      "name": "6cm - All",
+      "start": 5820000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 5850000000,
+      "name": "6cm - Sat downlinks/all modes",
+      "start": 5830000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 7075000000,
+      "name": "Military + Satellite",
+      "start": 5850000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 7110000000,
+      "name": "Space + Fixed",
+      "start": 7075000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 7250000000,
+      "name": "Space + PMSE",
+      "start": 7110000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 7300000000,
+      "name": "Military",
+      "start": 7250000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 7425000000,
+      "name": "Military + PMSE",
+      "start": 7300000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 7450000000,
+      "name": "Military + Fixed",
+      "start": 7425000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 7550000000,
+      "name": "Military + Space",
+      "start": 7450000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 7750000000,
+      "name": "Military + Fixed",
+      "start": 7550000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 7850000000,
+      "name": "Space + Fixed",
+      "start": 7750000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 7900000000,
+      "name": "Fixed",
+      "start": 7850000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 8025000000,
+      "name": "Military",
+      "start": 7900000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 8400000000,
+      "name": "Military + Space",
+      "start": 8025000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 8460000000,
+      "name": "Radio Astro + Other",
+      "start": 8400000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 8500000000,
+      "name": "Radio Astro + PMSE",
+      "start": 8460000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 8550000000,
+      "name": "Military + Licence-free",
+      "start": 8500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 8650000000,
+      "name": "Military + Space",
+      "start": 8550000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 9000000000,
+      "name": "Military + Licence-free",
+      "start": 8650000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 9200000000,
+      "name": "Air + Marine",
+      "start": 9000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 9300000000,
+      "name": "Marine + Military",
+      "start": 9200000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 9500000000,
+      "name": "Air + Marine",
+      "start": 9300000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 9900000000,
+      "name": "Military + Space",
+      "start": 9500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 9975000000,
+      "name": "Military + Licence-free",
+      "start": 9900000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 10000000000,
+      "name": "Military + Space",
+      "start": 9975000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 10125000000,
+      "name": "3cm - All (restricted)",
+      "start": 10000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 10225000000,
+      "name": "Fixed + Licence-free",
+      "start": 10125000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 10250000000,
+      "name": "3cm - All",
+      "start": 10225000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#e69f00",
+      "end": 10350000000,
+      "name": "3cm - Digital modes",
+      "start": 10250000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 10368000000,
+      "name": "3cm - All/WB",
+      "start": 10350000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 10370000000,
+      "name": "3cm - NB/EME/SSB",
+      "start": 10368000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 10450000000,
+      "name": "3cm - All",
+      "start": 10370000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 10475000000,
+      "name": "3cm - All/sats",
+      "start": 10450000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 10500000000,
+      "name": "3cm - Sat only",
+      "start": 10475000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 10575000000,
+      "name": "Military + Fixed",
+      "start": 10500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 10600000000,
+      "name": "Military + Licence-free",
+      "start": 10575000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 10675000000,
+      "name": "Space",
+      "start": 10600000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 10680000000,
+      "name": "Space + Licence-free",
+      "start": 10675000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 10700000000,
+      "name": "Radio Astro + Space",
+      "start": 10680000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 11700000000,
+      "name": "Satellite + Fixed",
+      "start": 10700000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 13250000000,
+      "name": "Military + Satellite",
+      "start": 11700000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 13400000000,
+      "name": "Air + Military",
+      "start": 13250000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 13750000000,
+      "name": "Military + Space",
+      "start": 13400000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 14000000000,
+      "name": "Military + Satellite",
+      "start": 13750000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 14250000000,
+      "name": "Satellite",
+      "start": 14000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 14300000000,
+      "name": "Satellite + Fixed",
+      "start": 14250000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 14400000000,
+      "name": "Satellite + Space",
+      "start": 14300000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 14470000000,
+      "name": "Satellite + Fixed",
+      "start": 14400000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 14500000000,
+      "name": "Satellite + Radio Astro",
+      "start": 14470000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 14620000000,
+      "name": "Fixed",
+      "start": 14500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 15230000000,
+      "name": "Military + Fixed",
+      "start": 14620000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 15350000000,
+      "name": "Fixed",
+      "start": 15230000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 15400000000,
+      "name": "Radio Astro + Space",
+      "start": 15350000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 15700000000,
+      "name": "Air + Military",
+      "start": 15400000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 16600000000,
+      "name": "Military",
+      "start": 15700000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 17100000000,
+      "name": "Military + Space",
+      "start": 16600000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 17200000000,
+      "name": "Military + Licence-free",
+      "start": 17100000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 17300000000,
+      "name": "Military + Space",
+      "start": 17200000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 17700000000,
+      "name": "Military + Satellite",
+      "start": 17300000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 18600000000,
+      "name": "Satellite + Fixed",
+      "start": 17700000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 18800000000,
+      "name": "Satellite + Space",
+      "start": 18600000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 19700000000,
+      "name": "Satellite + Fixed",
+      "start": 18800000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 20200000000,
+      "name": "Satellite",
+      "start": 19700000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 21200000000,
+      "name": "Military",
+      "start": 20200000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 21400000000,
+      "name": "Space + Fixed",
+      "start": 21200000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 21650000000,
+      "name": "Fixed",
+      "start": 21400000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 22000000000,
+      "name": "Fixed + Licence-free",
+      "start": 21650000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 22210000000,
+      "name": "Radio Astro + Fixed",
+      "start": 22000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 22500000000,
+      "name": "Radio Astro + Space",
+      "start": 22210000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 22550000000,
+      "name": "Fixed + Licence-free",
+      "start": 22500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 22810000000,
+      "name": "Space + Fixed",
+      "start": 22550000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 22860000000,
+      "name": "Radio Astro + Space",
+      "start": 22810000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 23150000000,
+      "name": "Space + Fixed",
+      "start": 22860000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 23600000000,
+      "name": "Fixed + Licence-free",
+      "start": 23150000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 24000000000,
+      "name": "Radio Astro + Space",
+      "start": 23600000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 24048750000,
+      "name": "24GHz - Sat/all modes",
+      "start": 24000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 24048800000,
+      "name": "24GHz - Local beacons",
+      "start": 24048750000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 24048995000,
+      "name": "24GHz - Beacons",
+      "start": 24048800000,
+      "type": "amateur"
+    },
+    {
+      "color": "#cc79a7",
+      "end": 24050000000,
+      "name": "24GHz - Sat/all modes",
+      "start": 24048995000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 24250000000,
+      "name": "24GHz - All",
+      "start": 24050000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 24450000000,
+      "name": "PMSE + Licence-free",
+      "start": 24250000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 24500000000,
+      "name": "PMSE + Mobile",
+      "start": 24450000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 25500000000,
+      "name": "Fixed + Mobile",
+      "start": 24500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 26500000000,
+      "name": "Time/Freq + Space",
+      "start": 25500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 27000000000,
+      "name": "Military + Time/Freq",
+      "start": 26500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 27500000000,
+      "name": "Military + Mobile",
+      "start": 27000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 27700000000,
+      "name": "Satellite + Licence-free",
+      "start": 27500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 27828500000,
+      "name": "Satellite",
+      "start": 27700000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 28444500000,
+      "name": "Satellite + Fixed",
+      "start": 27828500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 28500000000,
+      "name": "Satellite",
+      "start": 28444500000,
+      "type": "amateur"
+    },
+    {
+      "color": "#9c27b0",
+      "end": 30000000000,
+      "name": "Satellite + Space",
+      "start": 28500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 31000000000,
+      "name": "Military",
+      "start": 30000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 31300000000,
+      "name": "Time/Freq + Fixed",
+      "start": 31000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 31800000000,
+      "name": "Radio Astro + Space",
+      "start": 31300000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 31815000000,
+      "name": "Space",
+      "start": 31800000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 32300000000,
+      "name": "Space + Fixed",
+      "start": 31815000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 32571000000,
+      "name": "Fixed",
+      "start": 32300000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 33383000000,
+      "name": "Fixed",
+      "start": 32627000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 34200000000,
+      "name": "Military",
+      "start": 33400000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 34700000000,
+      "name": "Military + Space",
+      "start": 34200000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 35000000000,
+      "name": "Military",
+      "start": 34700000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 37000000000,
+      "name": "Military + Space",
+      "start": 35000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 37500000000,
+      "name": "Fixed",
+      "start": 37000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 39500000000,
+      "name": "Space + Fixed",
+      "start": 37500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 40500000000,
+      "name": "Military + Space",
+      "start": 39500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 42500000000,
+      "name": "Fixed",
+      "start": 40500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 43500000000,
+      "name": "Radio Astro + Fixed",
+      "start": 42500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 45500000000,
+      "name": "Military",
+      "start": 43500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 47000000000,
+      "name": "Space",
+      "start": 45500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 47088000000,
+      "name": "47GHz - All",
+      "start": 47000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#56b4e9",
+      "end": 47090000000,
+      "name": "47GHz - NB/Beacons",
+      "start": 47088000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 47200000000,
+      "name": "47GHz - All",
+      "start": 47090000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#f0e442",
+      "end": 48400000000,
+      "name": "PMSE",
+      "start": 48000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 49040000000,
+      "name": "Radio Astro",
+      "start": 48940000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 50200000000,
+      "name": "Fixed",
+      "start": 49200000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 50400000000,
+      "name": "Space",
+      "start": 50200000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 51200000000,
+      "name": "Military",
+      "start": 50400000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#777777",
+      "end": 51400000000,
+      "name": "Other",
+      "start": 51200000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 52600000000,
+      "name": "Radio Astro + Fixed",
+      "start": 51400000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 54250000000,
+      "name": "Radio Astro + Space",
+      "start": 52600000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 55780000000,
+      "name": "Space",
+      "start": 54250000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 58200000000,
+      "name": "Space + Fixed",
+      "start": 55780000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 59000000000,
+      "name": "Radio Astro + Space",
+      "start": 58200000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 59300000000,
+      "name": "Military + Space",
+      "start": 59000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 64000000000,
+      "name": "Military + Fixed",
+      "start": 59300000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 65000000000,
+      "name": "Radio Astro + Fixed",
+      "start": 64000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 66000000000,
+      "name": "Space + Fixed",
+      "start": 65000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 71000000000,
+      "name": "Space",
+      "start": 66000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 74000000000,
+      "name": "Military + Fixed",
+      "start": 71000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 75000000000,
+      "name": "Fixed",
+      "start": 74000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#8d6e63",
+      "end": 75500000000,
+      "name": "Fixed + Licence-free",
+      "start": 75000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 76000000000,
+      "name": "76GHz - All (preferred)",
+      "start": 75500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 77500000000,
+      "name": "76GHz - All",
+      "start": 76000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 78000000000,
+      "name": "76GHz - All (preferred NB centre)",
+      "start": 77500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 81000000000,
+      "name": "76GHz - All",
+      "start": 78000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 84000000000,
+      "name": "Military + Radio Astro",
+      "start": 81000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 85875000000,
+      "name": "Radio Astro + Fixed",
+      "start": 84000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 86000000000,
+      "name": "Radio Astro",
+      "start": 85875000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 92000000000,
+      "name": "Radio Astro + Space",
+      "start": 86000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#d55e00",
+      "end": 95000000000,
+      "name": "Military + Radio Astro",
+      "start": 92000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 102000000000,
+      "name": "Radio Astro + Space",
+      "start": 95000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 105000000000,
+      "name": "Radio Astro",
+      "start": 102000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 116250000000,
+      "name": "Radio Astro + Space",
+      "start": 105000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 122000000000,
+      "name": "Space",
+      "start": 116250000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 122250000000,
+      "name": "Space + Licence-free",
+      "start": 122000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 122251000000,
+      "name": "122GHz - NB",
+      "start": 122250000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 123000000000,
+      "name": "122GHz - All",
+      "start": 122251000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 134000000000,
+      "name": "Radio Astro + Space",
+      "start": 123000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 134928000000,
+      "name": "134GHz - All",
+      "start": 134000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 134930000000,
+      "name": "134GHz - NB",
+      "start": 134928000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 136000000000,
+      "name": "134GHz - All",
+      "start": 134930000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 141000000000,
+      "name": "134GHz - All (secondary)",
+      "start": 136000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 148500000000,
+      "name": "Radio Astro",
+      "start": 141000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 151500000000,
+      "name": "Radio Astro + Space",
+      "start": 148500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 155500000000,
+      "name": "Radio Astro",
+      "start": 151500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 158500000000,
+      "name": "Radio Astro + Space",
+      "start": 155500000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 167000000000,
+      "name": "Radio Astro + Space",
+      "start": 164000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 182000000000,
+      "name": "Space",
+      "start": 174800000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 185000000000,
+      "name": "Radio Astro + Space",
+      "start": 182000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 200000000000,
+      "name": "Space",
+      "start": 185000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 209000000000,
+      "name": "Radio Astro + Space",
+      "start": 200000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 217000000000,
+      "name": "Radio Astro",
+      "start": 209000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 226000000000,
+      "name": "Space",
+      "start": 217000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 231500000000,
+      "name": "Radio Astro + Space",
+      "start": 226000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 240000000000,
+      "name": "Space",
+      "start": 235000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 248000000000,
+      "name": "241GHz - All",
+      "start": 241000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#0072b2",
+      "end": 248001000000,
+      "name": "241GHz - NB",
+      "start": 248000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#009e73",
+      "end": 250000000000,
+      "name": "241GHz - All",
+      "start": 248001000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 265000000000,
+      "name": "Radio Astro + Space",
+      "start": 250000000000,
+      "type": "amateur"
+    },
+    {
+      "color": "#6a5acd",
+      "end": 275000000000,
+      "name": "Radio Astro",
+      "start": 265000000000,
+      "type": "amateur"
+    }
+  ]
+}
